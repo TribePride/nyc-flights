@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-30T22:59:19+00:00",
+ "updated_at": "2026-12-02T07:22:45+00:00",
  "routes_tracked": 538,
  "watches": [
   {
@@ -8,20 +8,20 @@
    "arrival_id": "MEX",
    "start": "2026-12-03",
    "end": "2026-12-06",
-   "price": 924,
+   "price": 923,
    "airport": "JFK",
    "arrives": "MEX",
    "ewr_saving": null,
    "airline": "Delta",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTAzKAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNRVgaMhIKMjAyNi0xMi0wNigBagcIARIDTUVYcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-11-30T22:58:42+00:00",
+   "checked_at": "2026-12-02T07:22:06+00:00",
    "is_ewr": false,
    "alt": {
-    "price": 729,
-    "airport": "EWR",
+    "price": 727,
+    "airport": "LGA",
     "stops": 1,
-    "minutes": 910
+    "minutes": 810
    },
    "bare_fare": false,
    "level": "typical",
@@ -32,10 +32,6 @@
    "tier": null,
    "under_pct": -71,
    "history": [
-    [
-     "2026-10-26",
-     568
-    ],
     [
      "2026-10-27",
      655
@@ -151,16 +147,20 @@
     [
      "2026-11-30",
      924
+    ],
+    [
+     "2026-12-02",
+     923
     ]
    ],
-   "change": 0,
-   "change_since": "2026-11-29",
-   "change_total": 356,
-   "first_date": "2026-10-26",
+   "change": -1,
+   "change_since": "2026-11-30",
+   "change_total": 268,
+   "first_date": "2026-10-27",
    "lowest_seen": 558,
    "lowest_seen_on": "2026-10-19",
-   "days_tracked": 37,
-   "days_out": 3
+   "days_tracked": 38,
+   "days_out": 1
   },
   {
    "id": "taiwan-dec",
@@ -256,7 +256,7 @@
    "lowest_seen": 559,
    "lowest_seen_on": "2026-10-27",
    "days_tracked": 15,
-   "days_out": 5
+   "days_out": 3
   },
   {
    "id": "japan-dec",
@@ -349,7 +349,7 @@
    "lowest_seen": 473,
    "lowest_seen_on": "2026-11-21",
    "days_tracked": 15,
-   "days_out": 8
+   "days_out": 6
   },
   {
    "id": "costa-rica-dec",
@@ -357,14 +357,14 @@
    "arrival_id": "LIR,SJO",
    "start": "2026-12-10",
    "end": "2026-12-14",
-   "price": 374,
+   "price": 435,
    "airport": "LGA",
    "arrives": "LIR",
    "ewr_saving": null,
    "airline": "Air Canada",
    "stops": 1,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAho7EgoyMDI2LTEyLTEwKAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNMSVJyBwgBEgNTSk8aOxIKMjAyNi0xMi0xNCgBagcIARIDTElSagcIARIDU0pPcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-11-30T22:58:47+00:00",
+   "checked_at": "2026-12-02T07:22:15+00:00",
    "is_ewr": false,
    "alt": null,
    "bare_fare": false,
@@ -374,12 +374,8 @@
     760
    ],
    "tier": null,
-   "under_pct": -2,
+   "under_pct": -19,
    "history": [
-    [
-     "2026-10-25",
-     371
-    ],
     [
      "2026-10-26",
      371
@@ -495,16 +491,20 @@
     [
      "2026-11-30",
      374
+    ],
+    [
+     "2026-12-02",
+     435
     ]
    ],
-   "change": -53,
-   "change_since": "2026-11-29",
-   "change_total": 3,
-   "first_date": "2026-10-25",
+   "change": 61,
+   "change_since": "2026-11-30",
+   "change_total": 64,
+   "first_date": "2026-10-26",
    "lowest_seen": 351,
    "lowest_seen_on": "2026-10-19",
-   "days_tracked": 36,
-   "days_out": 10
+   "days_tracked": 37,
+   "days_out": 8
   },
   {
    "id": "las-vegas-dec-26",
@@ -514,24 +514,24 @@
    "end": "2026-12-26",
    "every": 4,
    "offset": 0,
-   "price": 427,
+   "price": 397,
    "airport": "JFK",
    "arrives": "LAS",
    "ewr_saving": null,
-   "airline": "American",
+   "airline": "JetBlue",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTE4KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNMQVMaMhIKMjAyNi0xMi0yNigBagcIARIDTEFTcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-11-28T17:51:24+00:00",
+   "checked_at": "2026-12-02T07:22:21+00:00",
    "is_ewr": false,
    "alt": null,
    "bare_fare": false,
    "level": "typical",
    "typical": [
-    300,
-    500
+    315,
+    510
    ],
    "tier": null,
-   "under_pct": -42,
+   "under_pct": -26,
    "history": [
     [
      "2026-11-11",
@@ -548,16 +548,20 @@
     [
      "2026-11-28",
      427
+    ],
+    [
+     "2026-12-02",
+     397
     ]
    ],
-   "change": 20,
-   "change_since": "2026-11-24",
-   "change_total": 14,
+   "change": -30,
+   "change_since": "2026-11-28",
+   "change_total": -16,
    "first_date": "2026-11-11",
-   "lowest_seen": 407,
-   "lowest_seen_on": "2026-11-24",
-   "days_tracked": 4,
-   "days_out": 18
+   "lowest_seen": 397,
+   "lowest_seen_on": "2026-12-02",
+   "days_tracked": 5,
+   "days_out": 16
   },
   {
    "id": "las-vegas-dec-27",
@@ -606,7 +610,7 @@
    "lowest_seen": 454,
    "lowest_seen_on": "2026-11-19",
    "days_tracked": 3,
-   "days_out": 18
+   "days_out": 16
   },
   {
    "id": "las-vegas-dec-28",
@@ -659,7 +663,7 @@
    "lowest_seen": 437,
    "lowest_seen_on": "2026-11-18",
    "days_tracked": 4,
-   "days_out": 18
+   "days_out": 16
   },
   {
    "id": "las-vegas-dec-29",
@@ -708,7 +712,7 @@
    "lowest_seen": 434,
    "lowest_seen_on": "2026-11-25",
    "days_tracked": 3,
-   "days_out": 18
+   "days_out": 16
   },
   {
    "id": "korea-dec",
@@ -716,34 +720,25 @@
    "arrival_id": "ICN",
    "start": "2026-12-21",
    "end": "2026-12-31",
-   "price": 2855,
-   "airport": "JFK",
+   "price": 2299,
+   "airport": "EWR",
    "arrives": "ICN",
-   "ewr_saving": null,
-   "airline": "Delta",
-   "stops": 1,
+   "ewr_saving": 458,
+   "airline": "Air Premia",
+   "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTIxKAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNJQ04aMhIKMjAyNi0xMi0zMSgBagcIARIDSUNOcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-11-30T22:59:00+00:00",
-   "is_ewr": false,
-   "alt": {
-    "price": 2767,
-    "airport": "EWR",
-    "stops": 1,
-    "minutes": 1970
-   },
+   "checked_at": "2026-12-02T07:22:27+00:00",
+   "is_ewr": true,
+   "alt": null,
    "bare_fare": false,
-   "level": "high",
+   "level": "typical",
    "typical": [
     990,
     2300
    ],
    "tier": null,
-   "under_pct": -188,
+   "under_pct": -132,
    "history": [
-    [
-     "2026-10-25",
-     2319
-    ],
     [
      "2026-10-26",
      2474
@@ -859,16 +854,20 @@
     [
      "2026-11-30",
      2855
+    ],
+    [
+     "2026-12-02",
+     2299
     ]
    ],
-   "change": 577,
-   "change_since": "2026-11-29",
-   "change_total": 536,
-   "first_date": "2026-10-25",
+   "change": -556,
+   "change_since": "2026-11-30",
+   "change_total": -175,
+   "first_date": "2026-10-26",
    "lowest_seen": 2175,
    "lowest_seen_on": "2026-10-27",
-   "days_tracked": 35,
-   "days_out": 21
+   "days_tracked": 36,
+   "days_out": 19
   },
   {
    "id": "manila-mar",
@@ -877,14 +876,14 @@
    "start": "2027-03-26",
    "end": "2027-04-10",
    "every": 2,
-   "price": 859,
+   "price": 959,
    "airport": "JFK",
    "arrives": "MNL",
    "ewr_saving": null,
    "airline": "Korean Air",
    "stops": 1,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI3LTAzLTI2KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNTkwaMhIKMjAyNy0wNC0xMCgBagcIARIDTU5McgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-11-30T22:59:07+00:00",
+   "checked_at": "2026-12-02T07:22:32+00:00",
    "is_ewr": false,
    "alt": null,
    "bare_fare": false,
@@ -894,12 +893,8 @@
     1400
    ],
    "tier": "good",
-   "under_pct": 11,
+   "under_pct": 0,
    "history": [
-    [
-     "2026-09-25",
-     945
-    ],
     [
      "2026-09-27",
      944
@@ -1015,16 +1010,20 @@
     [
      "2026-11-30",
      859
+    ],
+    [
+     "2026-12-02",
+     959
     ]
    ],
-   "change": 0,
-   "change_since": "2026-11-28",
-   "change_total": -86,
-   "first_date": "2026-09-25",
+   "change": 100,
+   "change_since": "2026-11-30",
+   "change_total": 15,
+   "first_date": "2026-09-27",
    "lowest_seen": 859,
    "lowest_seen_on": "2026-11-26",
-   "days_tracked": 34,
-   "days_out": 116
+   "days_tracked": 35,
+   "days_out": 114
   }
  ],
  "deals": [
@@ -1186,89 +1185,153 @@
    "origin": "JFK",
    "is_ewr": false,
    "ewr_saving": null,
-   "dest": "MUC",
-   "name": "Munich",
-   "country": "Germany",
-   "domestic": false,
-   "price": 460,
+   "dest": "SEA",
+   "name": "Seattle",
+   "country": "United States",
+   "domestic": true,
+   "price": 297,
    "typical": [
-    455,
-    960
+    180,
+    530
    ],
-   "under_pct": -1,
-   "position": 0.01,
-   "z": -5.1,
-   "start": "2027-01-14",
-   "end": "2027-01-21",
-   "trip": "week",
-   "airline": "Condor",
-   "stops": 1,
+   "under_pct": -65,
+   "position": 0.33,
+   "z": -4.0,
+   "start": "2027-01-07",
+   "end": "2027-01-10",
+   "trip": "weekend",
+   "airline": "Alaska",
+   "stops": 0,
    "bare_fare": false,
-   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAxLTE0KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNNVUMaKRIKMjAyNy0wMS0yMSgBagcIARIDTVVDcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
-   "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_6gtApFe2tOHhproeOzj1XVyhkFzg96JJsnC-RjAX7pMyNitfWlL6RELvi3k25802wTvN3Lioy44KcolaJemEEOcnstK-UpGifLdi_w",
-   "verified_at": "2026-11-28T17:52:08+00:00",
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAxLTA3KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNTRUEaKRIKMjAyNy0wMS0xMCgBagcIARIDU0VBcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
+   "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSAiBpSv2yUgizRXFmwGP3MTh6M7DGi6u5WgjN5zbRJ9jD42_UzeQNdCTyuPiU5fj8jF1Podav6__a_A",
+   "verified_at": "2026-12-02T07:22:45+00:00",
    "history": [
     [
-     "2026-09-21",
-     609
+     "2026-09-23",
+     392
     ],
     [
      "2026-09-25",
-     620
+     377
+    ],
+    [
+     "2026-09-27",
+     377
     ],
     [
      "2026-09-29",
-     606
+     377
+    ],
+    [
+     "2026-10-01",
+     362
     ],
     [
      "2026-10-03",
-     604
+     377
+    ],
+    [
+     "2026-10-05",
+     312
     ],
     [
      "2026-10-07",
-     614
+     311
+    ],
+    [
+     "2026-10-09",
+     377
     ],
     [
      "2026-10-11",
-     630
+     377
     ],
     [
-     "2026-10-15",
-     640
+     "2026-10-13",
+     387
     ],
     [
      "2026-10-19",
-     630
+     324
+    ],
+    [
+     "2026-10-21",
+     323
     ],
     [
      "2026-10-23",
-     630
+     323
+    ],
+    [
+     "2026-10-25",
+     382
     ],
     [
      "2026-10-27",
-     653
+     359
+    ],
+    [
+     "2026-10-29",
+     359
     ],
     [
      "2026-10-31",
-     650
+     367
+    ],
+    [
+     "2026-11-02",
+     367
+    ],
+    [
+     "2026-11-04",
+     397
+    ],
+    [
+     "2026-11-06",
+     377
+    ],
+    [
+     "2026-11-08",
+     367
+    ],
+    [
+     "2026-11-10",
+     347
+    ],
+    [
+     "2026-11-18",
+     367
     ],
     [
      "2026-11-20",
-     370
+     357
+    ],
+    [
+     "2026-11-22",
+     377
     ],
     [
      "2026-11-24",
-     440
+     372
     ],
     [
-     "2026-11-28",
-     460
+     "2026-11-26",
+     372
+    ],
+    [
+     "2026-11-30",
+     297
+    ],
+    [
+     "2026-12-02",
+     297
     ]
    ],
-   "change": 20,
-   "change_since": "2026-11-24",
-   "change_total": -149,
-   "first_date": "2026-09-21"
+   "change": 0,
+   "change_since": "2026-11-30",
+   "change_total": -95,
+   "first_date": "2026-09-23"
   },
   {
    "tier": "great",
