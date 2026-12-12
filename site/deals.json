@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T02:57:42+00:00",
+ "updated_at": "2026-12-12T02:58:27+00:00",
  "routes_tracked": 541,
  "watches": [
   {
@@ -65,7 +65,7 @@
    "lowest_seen": 397,
    "lowest_seen_on": "2026-12-02",
    "days_tracked": 7,
-   "days_out": 7
+   "days_out": 6
   },
   {
    "id": "las-vegas-dec-27",
@@ -123,7 +123,7 @@
    "lowest_seen": 454,
    "lowest_seen_on": "2026-11-19",
    "days_tracked": 4,
-   "days_out": 7
+   "days_out": 6
   },
   {
    "id": "las-vegas-dec-28",
@@ -133,24 +133,24 @@
    "end": "2026-12-28",
    "every": 4,
    "offset": 2,
-   "price": 507,
+   "price": 472,
    "airport": "JFK",
    "arrives": "LAS",
    "ewr_saving": null,
-   "airline": "Sun Country Airlines",
-   "stops": 1,
+   "airline": "JetBlue",
+   "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTE4KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNMQVMaMhIKMjAyNi0xMi0yOCgBagcIARIDTEFTcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-08T21:37:28+00:00",
+   "checked_at": "2026-12-12T02:57:07+00:00",
    "is_ewr": false,
    "alt": null,
-   "bare_fare": true,
+   "bare_fare": false,
    "level": "high",
    "typical": [
     300,
-    445
+    450
    ],
    "tier": null,
-   "under_pct": -89,
+   "under_pct": -57,
    "history": [
     [
      "2026-11-18",
@@ -175,16 +175,20 @@
     [
      "2026-12-08",
      507
+    ],
+    [
+     "2026-12-12",
+     472
     ]
    ],
-   "change": 24,
-   "change_since": "2026-12-04",
-   "change_total": 70,
+   "change": -35,
+   "change_since": "2026-12-08",
+   "change_total": 35,
    "first_date": "2026-11-18",
    "lowest_seen": 437,
    "lowest_seen_on": "2026-11-18",
-   "days_tracked": 6,
-   "days_out": 7
+   "days_tracked": 7,
+   "days_out": 6
   },
   {
    "id": "las-vegas-dec-29",
@@ -246,7 +250,7 @@
    "lowest_seen": 434,
    "lowest_seen_on": "2026-11-25",
    "days_tracked": 5,
-   "days_out": 7
+   "days_out": 6
   },
   {
    "id": "korea-dec",
@@ -406,7 +410,7 @@
    "lowest_seen": 2175,
    "lowest_seen_on": "2026-10-27",
    "days_tracked": 44,
-   "days_out": 10
+   "days_out": 9
   },
   {
    "id": "manila-mar",
@@ -422,7 +426,7 @@
    "airline": "Korean Air",
    "stops": 1,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI3LTAzLTI2KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNTkwaMhIKMjAyNy0wNC0xMCgBagcIARIDTU5McgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-10T00:25:49+00:00",
+   "checked_at": "2026-12-12T02:57:41+00:00",
    "is_ewr": false,
    "alt": null,
    "bare_fare": false,
@@ -434,10 +438,6 @@
    "tier": "good",
    "under_pct": 14,
    "history": [
-    [
-     "2026-10-05",
-     874
-    ],
     [
      "2026-10-07",
      925
@@ -553,16 +553,20 @@
     [
      "2026-12-10",
      823
+    ],
+    [
+     "2026-12-12",
+     823
     ]
    ],
    "change": 0,
-   "change_since": "2026-12-08",
-   "change_total": -51,
-   "first_date": "2026-10-05",
+   "change_since": "2026-12-10",
+   "change_total": -102,
+   "first_date": "2026-10-07",
    "lowest_seen": 823,
    "lowest_seen_on": "2026-12-06",
-   "days_tracked": 39,
-   "days_out": 105
+   "days_tracked": 40,
+   "days_out": 104
   }
  ],
  "deals": [
