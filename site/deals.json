@@ -1,6 +1,6 @@
 {
- "updated_at": "2026-12-12T02:58:27+00:00",
- "routes_tracked": 541,
+ "updated_at": "2026-12-13T01:40:09+00:00",
+ "routes_tracked": 542,
  "watches": [
   {
    "id": "las-vegas-dec-26",
@@ -65,7 +65,7 @@
    "lowest_seen": 397,
    "lowest_seen_on": "2026-12-02",
    "days_tracked": 7,
-   "days_out": 6
+   "days_out": 5
   },
   {
    "id": "las-vegas-dec-27",
@@ -123,7 +123,7 @@
    "lowest_seen": 454,
    "lowest_seen_on": "2026-11-19",
    "days_tracked": 4,
-   "days_out": 6
+   "days_out": 5
   },
   {
    "id": "las-vegas-dec-28",
@@ -188,7 +188,7 @@
    "lowest_seen": 437,
    "lowest_seen_on": "2026-11-18",
    "days_tracked": 7,
-   "days_out": 6
+   "days_out": 5
   },
   {
    "id": "las-vegas-dec-29",
@@ -250,7 +250,7 @@
    "lowest_seen": 434,
    "lowest_seen_on": "2026-11-25",
    "days_tracked": 5,
-   "days_out": 6
+   "days_out": 5
   },
   {
    "id": "korea-dec",
@@ -258,20 +258,20 @@
    "arrival_id": "ICN",
    "start": "2026-12-21",
    "end": "2026-12-31",
-   "price": 2464,
+   "price": 2278,
    "airport": "EWR",
    "arrives": "ICN",
-   "ewr_saving": 476,
-   "airline": "Air Premia",
+   "ewr_saving": 667,
+   "airline": "United",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTIxKAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNJQ04aMhIKMjAyNi0xMi0zMSgBagcIARIDSUNOcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-11T02:57:01+00:00",
+   "checked_at": "2026-12-13T01:39:01+00:00",
    "is_ewr": true,
    "alt": {
-    "price": 2202,
-    "airport": "EWR",
+    "price": 2233,
+    "airport": "JFK",
     "stops": 1,
-    "minutes": 1800
+    "minutes": 2270
    },
    "bare_fare": false,
    "level": "typical",
@@ -280,12 +280,8 @@
     2300
    ],
    "tier": null,
-   "under_pct": -171,
+   "under_pct": -150,
    "history": [
-    [
-     "2026-11-03",
-     2280
-    ],
     [
      "2026-11-04",
      2328
@@ -401,16 +397,20 @@
     [
      "2026-12-11",
      2464
+    ],
+    [
+     "2026-12-13",
+     2278
     ]
    ],
-   "change": -250,
-   "change_since": "2026-12-10",
-   "change_total": 184,
-   "first_date": "2026-11-03",
+   "change": -186,
+   "change_since": "2026-12-11",
+   "change_total": -50,
+   "first_date": "2026-11-04",
    "lowest_seen": 2175,
    "lowest_seen_on": "2026-10-27",
-   "days_tracked": 44,
-   "days_out": 9
+   "days_tracked": 45,
+   "days_out": 8
   },
   {
    "id": "manila-mar",
@@ -566,7 +566,7 @@
    "lowest_seen": 823,
    "lowest_seen_on": "2026-12-06",
    "days_tracked": 40,
-   "days_out": 104
+   "days_out": 103
   }
  ],
  "deals": [
@@ -819,6 +819,353 @@
    "change_since": "2026-12-07",
    "change_total": -60,
    "first_date": "2026-09-24"
+  },
+  {
+   "tier": "rare",
+   "origin": "LGA",
+   "is_ewr": false,
+   "ewr_saving": null,
+   "dest": "MCO",
+   "name": "Orlando",
+   "country": "United States",
+   "domestic": true,
+   "price": 95,
+   "typical": [
+    55,
+    225
+   ],
+   "under_pct": -182,
+   "position": 0.59,
+   "z": -3.3,
+   "start": "2027-02-04",
+   "end": "2027-02-10",
+   "trip": "week",
+   "airline": "Frontier",
+   "stops": 0,
+   "bare_fare": true,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTA0KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNNQ08aKRIKMjAyNy0wMi0xMCgBagcIARIDTUNPcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
+   "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS3xnYk_lGP7Z8SnXNwAITWUnFAzk9EgdltcnifbUZ4YmM98UmHYrvAcE2BdOo4UqiROPXA25uWGlUJbglqLWoptWA76kEGZm09ppMA8A",
+   "verified_at": "2026-12-13T01:39:47+00:00",
+   "history": [
+    [
+     "2026-09-26",
+     130
+    ],
+    [
+     "2026-09-28",
+     130
+    ],
+    [
+     "2026-09-30",
+     130
+    ],
+    [
+     "2026-10-02",
+     130
+    ],
+    [
+     "2026-10-04",
+     110
+    ],
+    [
+     "2026-10-06",
+     130
+    ],
+    [
+     "2026-10-08",
+     130
+    ],
+    [
+     "2026-10-10",
+     130
+    ],
+    [
+     "2026-10-12",
+     126
+    ],
+    [
+     "2026-10-14",
+     126
+    ],
+    [
+     "2026-10-16",
+     142
+    ],
+    [
+     "2026-10-18",
+     156
+    ],
+    [
+     "2026-10-20",
+     156
+    ],
+    [
+     "2026-10-22",
+     150
+    ],
+    [
+     "2026-10-24",
+     115
+    ],
+    [
+     "2026-10-26",
+     130
+    ],
+    [
+     "2026-10-28",
+     110
+    ],
+    [
+     "2026-10-30",
+     119
+    ],
+    [
+     "2026-11-01",
+     119
+    ],
+    [
+     "2026-11-19",
+     123
+    ],
+    [
+     "2026-11-21",
+     123
+    ],
+    [
+     "2026-11-23",
+     120
+    ],
+    [
+     "2026-11-25",
+     115
+    ],
+    [
+     "2026-11-27",
+     115
+    ],
+    [
+     "2026-11-29",
+     115
+    ],
+    [
+     "2026-12-03",
+     114
+    ],
+    [
+     "2026-12-05",
+     130
+    ],
+    [
+     "2026-12-07",
+     130
+    ],
+    [
+     "2026-12-11",
+     115
+    ],
+    [
+     "2026-12-13",
+     95
+    ]
+   ],
+   "change": -20,
+   "change_since": "2026-12-11",
+   "change_total": -35,
+   "first_date": "2026-09-26"
+  },
+  {
+   "tier": "great",
+   "origin": "JFK",
+   "is_ewr": false,
+   "ewr_saving": null,
+   "dest": "BKK",
+   "name": "Bangkok",
+   "country": "Thailand",
+   "domestic": false,
+   "price": 734,
+   "typical": [
+    900,
+    1500
+   ],
+   "under_pct": 18,
+   "position": -0.28,
+   "z": -2.4,
+   "start": "2027-05-06",
+   "end": "2027-05-12",
+   "trip": "week",
+   "airline": "ANA",
+   "stops": 1,
+   "bare_fare": false,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTA1LTA2KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNCS0saKRIKMjAyNy0wNS0xMigBagcIARIDQktLcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
+   "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPIoqStMvXXTYbUQSylJYyWjY5HYM1GX-AALOOPHhXdXZDY56SSslLQDDkdhOxRX31c8qW7XFzS5zSEG6PGhEhGzxEbzyUYrqVxP_mBg",
+   "verified_at": "2026-12-13T01:39:58+00:00",
+   "history": [
+    [
+     "2026-09-20",
+     799
+    ],
+    [
+     "2026-09-24",
+     771
+    ],
+    [
+     "2026-09-28",
+     850
+    ],
+    [
+     "2026-10-02",
+     832
+    ],
+    [
+     "2026-10-06",
+     850
+    ],
+    [
+     "2026-10-10",
+     850
+    ],
+    [
+     "2026-10-14",
+     822
+    ],
+    [
+     "2026-10-18",
+     867
+    ],
+    [
+     "2026-10-22",
+     836
+    ],
+    [
+     "2026-10-26",
+     836
+    ],
+    [
+     "2026-10-30",
+     860
+    ],
+    [
+     "2026-11-19",
+     865
+    ],
+    [
+     "2026-11-23",
+     828
+    ],
+    [
+     "2026-11-27",
+     728
+    ],
+    [
+     "2026-12-05",
+     734
+    ],
+    [
+     "2026-12-13",
+     734
+    ]
+   ],
+   "change": 0,
+   "change_since": "2026-12-05",
+   "change_total": -65,
+   "first_date": "2026-09-20"
+  },
+  {
+   "tier": "good",
+   "origin": "JFK",
+   "is_ewr": false,
+   "ewr_saving": null,
+   "dest": "SIN",
+   "name": "Singapore",
+   "country": "Singapore",
+   "domestic": false,
+   "price": 775,
+   "typical": [
+    880,
+    1200
+   ],
+   "under_pct": 12,
+   "position": -0.33,
+   "z": -2.1,
+   "start": "2027-04-15",
+   "end": "2027-04-21",
+   "trip": "week",
+   "airline": "ANA",
+   "stops": 1,
+   "bare_fare": false,
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTA0LTE1KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNTSU4aKRIKMjAyNy0wNC0yMSgBagcIARIDU0lOcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
+   "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5MZANahGWGojOnBhNsGKwmysClHQwgfhNqCVKxOMNwqgR3t7v3xmS3kVs32P5XxZ68PLnueWvYdfjIUnC8sLri52eZC3ybK1qlZ-dKA",
+   "verified_at": "2026-12-13T01:40:09+00:00",
+   "history": [
+    [
+     "2026-09-20",
+     825
+    ],
+    [
+     "2026-09-24",
+     849
+    ],
+    [
+     "2026-09-28",
+     875
+    ],
+    [
+     "2026-10-02",
+     850
+    ],
+    [
+     "2026-10-06",
+     894
+    ],
+    [
+     "2026-10-10",
+     893
+    ],
+    [
+     "2026-10-14",
+     875
+    ],
+    [
+     "2026-10-18",
+     888
+    ],
+    [
+     "2026-10-22",
+     852
+    ],
+    [
+     "2026-10-26",
+     899
+    ],
+    [
+     "2026-10-30",
+     860
+    ],
+    [
+     "2026-11-19",
+     901
+    ],
+    [
+     "2026-11-23",
+     899
+    ],
+    [
+     "2026-11-27",
+     746
+    ],
+    [
+     "2026-12-05",
+     771
+    ],
+    [
+     "2026-12-13",
+     775
+    ]
+   ],
+   "change": 4,
+   "change_since": "2026-12-05",
+   "change_total": -50,
+   "first_date": "2026-09-20"
   }
  ],
  "honorable_mentions": []
