@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T01:40:09+00:00",
+ "updated_at": "2026-12-14T01:27:38+00:00",
  "routes_tracked": 542,
  "watches": [
   {
@@ -10,24 +10,29 @@
    "end": "2026-12-26",
    "every": 4,
    "offset": 0,
-   "price": 504,
+   "price": 508,
    "airport": "JFK",
    "arrives": "LAS",
    "ewr_saving": null,
    "airline": "Delta",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTE4KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNMQVMaMhIKMjAyNi0xMi0yNigBagcIARIDTEFTcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-10T00:25:29+00:00",
+   "checked_at": "2026-12-14T01:26:33+00:00",
    "is_ewr": false,
-   "alt": null,
+   "alt": {
+    "price": 459,
+    "airport": "LGA",
+    "stops": 1,
+    "minutes": 623
+   },
    "bare_fare": false,
    "level": "typical",
    "typical": [
-    320,
+    325,
     520
    ],
    "tier": null,
-   "under_pct": -58,
+   "under_pct": -56,
    "history": [
     [
      "2026-11-11",
@@ -56,16 +61,20 @@
     [
      "2026-12-10",
      504
+    ],
+    [
+     "2026-12-14",
+     508
     ]
    ],
-   "change": 32,
-   "change_since": "2026-12-06",
-   "change_total": 91,
+   "change": 4,
+   "change_since": "2026-12-10",
+   "change_total": 95,
    "first_date": "2026-11-11",
    "lowest_seen": 397,
    "lowest_seen_on": "2026-12-02",
-   "days_tracked": 7,
-   "days_out": 5
+   "days_tracked": 8,
+   "days_out": 4
   },
   {
    "id": "las-vegas-dec-27",
@@ -123,7 +132,7 @@
    "lowest_seen": 454,
    "lowest_seen_on": "2026-11-19",
    "days_tracked": 4,
-   "days_out": 5
+   "days_out": 4
   },
   {
    "id": "las-vegas-dec-28",
@@ -188,7 +197,7 @@
    "lowest_seen": 437,
    "lowest_seen_on": "2026-11-18",
    "days_tracked": 7,
-   "days_out": 5
+   "days_out": 4
   },
   {
    "id": "las-vegas-dec-29",
@@ -250,7 +259,7 @@
    "lowest_seen": 434,
    "lowest_seen_on": "2026-11-25",
    "days_tracked": 5,
-   "days_out": 5
+   "days_out": 4
   },
   {
    "id": "korea-dec",
@@ -261,17 +270,17 @@
    "price": 2278,
    "airport": "EWR",
    "arrives": "ICN",
-   "ewr_saving": 667,
+   "ewr_saving": 701,
    "airline": "United",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTIxKAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNJQ04aMhIKMjAyNi0xMi0zMSgBagcIARIDSUNOcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-13T01:39:01+00:00",
+   "checked_at": "2026-12-14T01:26:50+00:00",
    "is_ewr": true,
    "alt": {
-    "price": 2233,
-    "airport": "JFK",
+    "price": 2195,
+    "airport": "EWR",
     "stops": 1,
-    "minutes": 2270
+    "minutes": 1800
    },
    "bare_fare": false,
    "level": "typical",
@@ -282,10 +291,6 @@
    "tier": null,
    "under_pct": -150,
    "history": [
-    [
-     "2026-11-04",
-     2328
-    ],
     [
      "2026-11-05",
      2554
@@ -401,16 +406,20 @@
     [
      "2026-12-13",
      2278
+    ],
+    [
+     "2026-12-14",
+     2278
     ]
    ],
-   "change": -186,
-   "change_since": "2026-12-11",
-   "change_total": -50,
-   "first_date": "2026-11-04",
+   "change": 0,
+   "change_since": "2026-12-13",
+   "change_total": -276,
+   "first_date": "2026-11-05",
    "lowest_seen": 2175,
    "lowest_seen_on": "2026-10-27",
-   "days_tracked": 45,
-   "days_out": 8
+   "days_tracked": 46,
+   "days_out": 7
   },
   {
    "id": "manila-mar",
@@ -426,7 +435,7 @@
    "airline": "Korean Air",
    "stops": 1,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI3LTAzLTI2KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNNTkwaMhIKMjAyNy0wNC0xMCgBagcIARIDTU5McgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-12T02:57:41+00:00",
+   "checked_at": "2026-12-14T01:26:57+00:00",
    "is_ewr": false,
    "alt": null,
    "bare_fare": false,
@@ -438,10 +447,6 @@
    "tier": "good",
    "under_pct": 14,
    "history": [
-    [
-     "2026-10-07",
-     925
-    ],
     [
      "2026-10-09",
      903
@@ -557,16 +562,20 @@
     [
      "2026-12-12",
      823
+    ],
+    [
+     "2026-12-14",
+     823
     ]
    ],
    "change": 0,
-   "change_since": "2026-12-10",
-   "change_total": -102,
-   "first_date": "2026-10-07",
+   "change_since": "2026-12-12",
+   "change_total": -80,
+   "first_date": "2026-10-09",
    "lowest_seen": 823,
    "lowest_seen_on": "2026-12-06",
-   "days_tracked": 40,
-   "days_out": 103
+   "days_tracked": 41,
+   "days_out": 102
   }
  ],
  "deals": [
@@ -575,96 +584,100 @@
    "origin": "JFK",
    "is_ewr": false,
    "ewr_saving": null,
-   "dest": "PIX",
-   "name": "Pico Island",
-   "country": "Portugal",
+   "dest": "MUC",
+   "name": "Munich",
+   "country": "Germany",
    "domestic": false,
-   "price": 609,
+   "price": 520,
    "typical": [
-    620,
-    1700
+    485,
+    750
    ],
-   "under_pct": 2,
-   "position": -0.01,
-   "z": -3.3,
-   "start": "2027-03-27",
-   "end": "2027-04-02",
+   "under_pct": -7,
+   "position": 0.13,
+   "z": -2.9,
+   "start": "2027-02-18",
+   "end": "2027-02-26",
    "trip": "week",
-   "airline": "Azores Airlines",
+   "airline": "Condor",
    "stops": 1,
    "bare_fare": false,
-   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAzLTI3KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNQSVgaKRIKMjAyNy0wNC0wMigBagcIARIDUElYcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
-   "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtw9Sy9lfHJ1fPv79LC0WN75N112R7so3j76obLj93PXjobgpC7JRu983nloip84hvPR0gRFgqou7jnVRs-0JKSNieztSW_IdpNMPadQ",
-   "verified_at": "2026-12-10T00:26:24+00:00",
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTE4KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNNVUMaKRIKMjAyNy0wMi0yNigBagcIARIDTVVDcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
+   "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS_6gtApFe2tOHhproeOzj1XVyhkFzg96JJsnC-RjAX7pMyNitfWlL6RELvi3k25802wTvN3Lioy44KcolaJemEEOcnstK-UpGifLdi_w",
+   "verified_at": "2026-12-14T01:27:22+00:00",
    "history": [
     [
      "2026-09-21",
-     748
+     609
     ],
     [
      "2026-09-25",
-     732
+     620
     ],
     [
      "2026-09-29",
-     732
+     606
     ],
     [
      "2026-10-03",
-     610
+     604
     ],
     [
      "2026-10-07",
-     609
+     614
     ],
     [
      "2026-10-11",
-     609
+     630
     ],
     [
      "2026-10-15",
-     609
+     640
     ],
     [
      "2026-10-19",
-     609
+     630
     ],
     [
      "2026-10-23",
-     731
+     630
     ],
     [
      "2026-10-27",
-     731
+     653
     ],
     [
      "2026-10-31",
-     731
+     650
     ],
     [
      "2026-11-20",
-     730
+     370
     ],
     [
      "2026-11-24",
-     730
+     440
     ],
     [
      "2026-11-28",
-     731
+     460
     ],
     [
      "2026-12-06",
-     609
+     510
     ],
     [
      "2026-12-10",
-     609
+     590
+    ],
+    [
+     "2026-12-14",
+     520
     ]
    ],
-   "change": 0,
-   "change_since": "2026-12-06",
-   "change_total": -139,
+   "change": -70,
+   "change_since": "2026-12-10",
+   "change_total": -89,
    "first_date": "2026-09-21"
   },
   {
