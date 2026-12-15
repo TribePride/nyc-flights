@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-14T01:27:38+00:00",
+ "updated_at": "2026-12-15T07:10:43+00:00",
  "routes_tracked": 542,
  "watches": [
   {
@@ -74,7 +74,7 @@
    "lowest_seen": 397,
    "lowest_seen_on": "2026-12-02",
    "days_tracked": 8,
-   "days_out": 4
+   "days_out": 3
   },
   {
    "id": "las-vegas-dec-27",
@@ -132,7 +132,7 @@
    "lowest_seen": 454,
    "lowest_seen_on": "2026-11-19",
    "days_tracked": 4,
-   "days_out": 4
+   "days_out": 3
   },
   {
    "id": "las-vegas-dec-28",
@@ -197,7 +197,7 @@
    "lowest_seen": 437,
    "lowest_seen_on": "2026-11-18",
    "days_tracked": 7,
-   "days_out": 4
+   "days_out": 3
   },
   {
    "id": "las-vegas-dec-29",
@@ -207,29 +207,24 @@
    "end": "2026-12-29",
    "every": 4,
    "offset": 3,
-   "price": 672,
+   "price": 482,
    "airport": "JFK",
    "arrives": "LAS",
    "ewr_saving": null,
-   "airline": "American",
-   "stops": 0,
+   "airline": "JetBlue",
+   "stops": 1,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTE4KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNMQVMaMhIKMjAyNi0xMi0yOSgBagcIARIDTEFTcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-07T23:26:28+00:00",
+   "checked_at": "2026-12-15T07:09:45+00:00",
    "is_ewr": false,
-   "alt": {
-    "price": 631,
-    "airport": "EWR",
-    "stops": 1,
-    "minutes": 715
-   },
+   "alt": null,
    "bare_fare": false,
    "level": "high",
    "typical": [
-    300,
-    445
+    305,
+    450
    ],
    "tier": null,
-   "under_pct": -124,
+   "under_pct": -58,
    "history": [
     [
      "2026-11-21",
@@ -250,16 +245,20 @@
     [
      "2026-12-07",
      672
+    ],
+    [
+     "2026-12-15",
+     482
     ]
    ],
-   "change": 235,
-   "change_since": "2026-12-03",
-   "change_total": 215,
+   "change": -190,
+   "change_since": "2026-12-07",
+   "change_total": 25,
    "first_date": "2026-11-21",
    "lowest_seen": 434,
    "lowest_seen_on": "2026-11-25",
-   "days_tracked": 5,
-   "days_out": 4
+   "days_tracked": 6,
+   "days_out": 3
   },
   {
    "id": "korea-dec",
@@ -270,31 +269,27 @@
    "price": 2278,
    "airport": "EWR",
    "arrives": "ICN",
-   "ewr_saving": 701,
+   "ewr_saving": 418,
    "airline": "United",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI2LTEyLTIxKAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNJQ04aMhIKMjAyNi0xMi0zMSgBagcIARIDSUNOcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-14T01:26:50+00:00",
+   "checked_at": "2026-12-15T07:10:05+00:00",
    "is_ewr": true,
    "alt": {
-    "price": 2195,
-    "airport": "EWR",
+    "price": 2222,
+    "airport": "JFK",
     "stops": 1,
-    "minutes": 1800
+    "minutes": 2270
    },
    "bare_fare": false,
    "level": "typical",
    "typical": [
-    910,
+    900,
     2300
    ],
    "tier": null,
-   "under_pct": -150,
+   "under_pct": -153,
    "history": [
-    [
-     "2026-11-05",
-     2554
-    ],
     [
      "2026-11-06",
      2388
@@ -410,16 +405,28 @@
     [
      "2026-12-14",
      2278
+    ],
+    [
+     "2026-12-15",
+     2278
     ]
    ],
    "change": 0,
-   "change_since": "2026-12-13",
-   "change_total": -276,
-   "first_date": "2026-11-05",
+   "change_since": "2026-12-14",
+   "change_total": -110,
+   "first_date": "2026-11-06",
    "lowest_seen": 2175,
    "lowest_seen_on": "2026-10-27",
-   "days_tracked": 46,
-   "days_out": 7
+   "days_tracked": 47,
+   "days_out": 6
+  },
+  {
+   "id": "jacksonville-mar",
+   "name": "Jacksonville",
+   "arrival_id": "JAX",
+   "start": "2027-03-06",
+   "end": "2027-03-08",
+   "pending": true
   },
   {
    "id": "manila-mar",
@@ -575,7 +582,7 @@
    "lowest_seen": 823,
    "lowest_seen_on": "2026-12-06",
    "days_tracked": 41,
-   "days_out": 102
+   "days_out": 101
   }
  ],
  "deals": [
@@ -692,29 +699,21 @@
    "price": 197,
    "typical": [
     110,
-    215
+    220
    ],
    "under_pct": -79,
-   "position": 0.83,
+   "position": 0.79,
    "z": -3.4,
    "start": "2027-02-11",
    "end": "2027-02-17",
    "trip": "week",
-   "airline": "JetBlue",
+   "airline": "American",
    "stops": 0,
    "bare_fare": false,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTExKAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNCT1MaKRIKMjAyNy0wMi0xNygBagcIARIDQk9TcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
    "thumbnail": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR0Ijatew2hxV7jkGPAsiRB3H6Re26hsTSKIbl1Vlr-M6UhlpRY7lT9qi_6dpEY7pVOrIAsm2jRfiXY6iHIkMUjjxmZdGPGR1plRHOtzA",
-   "verified_at": "2026-12-11T02:57:23+00:00",
+   "verified_at": "2026-12-15T07:10:43+00:00",
    "history": [
-    [
-     "2026-09-24",
-     257
-    ],
-    [
-     "2026-09-26",
-     277
-    ],
     [
      "2026-09-28",
      277
@@ -826,12 +825,20 @@
     [
      "2026-12-11",
      197
+    ],
+    [
+     "2026-12-13",
+     197
+    ],
+    [
+     "2026-12-15",
+     197
     ]
    ],
-   "change": -20,
-   "change_since": "2026-12-07",
-   "change_total": -60,
-   "first_date": "2026-09-24"
+   "change": 0,
+   "change_since": "2026-12-13",
+   "change_total": -80,
+   "first_date": "2026-09-28"
   },
   {
    "tier": "rare",
