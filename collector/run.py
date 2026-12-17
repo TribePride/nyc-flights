@@ -182,9 +182,16 @@ def _airline_code(legs):
 
 
 def parse_watch(body, watch, today):
-    """One row per daily check of a watched trip: best JFK/LGA fare, and EWR's only if it clearly wins."""
-    nyc, ewr = best_itinerary(body, {"JFK", "LGA"}), best_itinerary(body, {"EWR"})
-    pick, saving = nyc, None
+    """One row per daily check of a watched trip: best JFK/LGA fare, and EWR's only if it clearly wins.
+
+    A watch with its own departure_id doesn't start in New York, so the best fare from any of its airports wins.
+    """
+    if "departure_id" in watch:
+        nyc, ewr, pick = None, None, best_itinerary(body)
+    else:
+        nyc, ewr = best_itinerary(body, {"JFK", "LGA"}), best_itinerary(body, {"EWR"})
+        pick = nyc
+    saving = None
     if ewr and (not nyc or score.ewr_passes(_eff(ewr), "great", _eff(nyc))):
         pick, saving = ewr, (_eff(nyc) - _eff(ewr) if nyc else None)
     if not pick:
@@ -392,13 +399,13 @@ def main(argv):
     checked = []
     for w in watches:
         try:
-            row = parse_watch(serp.flights(plan.ALL_NYC, w["arrival_id"], w["start"], w.get("end")), w, today)  # no end: one way
+            row = parse_watch(serp.flights(w.get("departure_id", plan.ALL_NYC), w["arrival_id"], w["start"], w.get("end")), w, today)  # no end: one way
         except serp.SerpError as e:
             print(f"watch failed {w['id']}: {e}", file=sys.stderr)
             continue
         if row:
-            print(f"watch {w['id']}: {row['airport']}-{row['arrives']} ${row['price']} level={row['insights']['price_level']} "
-                  f"(JFK/LGA ${row['nyc_price']}, EWR ${row['ewr_price']})")
+            split = "" if "departure_id" in w else f" (JFK/LGA ${row['nyc_price']}, EWR ${row['ewr_price']})"
+            print(f"watch {w['id']}: {row['airport']}-{row['arrives']} ${row['price']} level={row['insights']['price_level']}{split}")
             checked.append(row)
     _append(WATCH_DIR, checked, today)
     watch_rows += checked

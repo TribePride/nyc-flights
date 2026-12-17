@@ -6,5 +6,9 @@
   {"id": "las-vegas-dec-28", "name": "Las Vegas", "arrival_id": "LAS", "start": "2026-12-18", "end": "2026-12-28", "every": 4, "offset": 2},
   {"id": "las-vegas-dec-29", "name": "Las Vegas", "arrival_id": "LAS", "start": "2026-12-18", "end": "2026-12-29", "every": 4, "offset": 3},
   {"id": "jacksonville-mar", "name": "Jacksonville", "arrival_id": "JAX", "start": "2027-03-06", "end": "2027-03-08"},
-  {"id": "atlanta-feb", "name": "Atlanta", "arrival_id": "ATL", "start": "2027-02-05", "end": "2027-02-07"}
+  {"id": "atlanta-feb", "name": "Atlanta", "arrival_id": "ATL", "start": "2027-02-05", "end": "2027-02-07"},
+  {"id": "ph-japan-apr-2", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-02", "every": 4, "offset": 0},
+  {"id": "ph-japan-apr-4", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-04", "every": 4, "offset": 1},
+  {"id": "ph-japan-apr-7", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-07", "every": 4, "offset": 2},
+  {"id": "ph-japan-apr-9", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-09", "every": 4, "offset": 3}
 ]

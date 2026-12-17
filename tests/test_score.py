@@ -217,6 +217,12 @@ class Watches(unittest.TestCase):
         self.assertEqual((row["airport"], row["price"], row["ewr_saving"]), ("EWR", 150, 50))
         self.assertEqual((row["nyc_price"], row["ewr_price"]), (200, 150))
 
+    def test_watch_can_start_outside_new_york(self):
+        watch = {"id": "ph-japan", "name": "Philippines to Japan", "departure_id": "MNL,CEB", "arrival_id": "NRT", "start": "2027-04-02"}
+        row = run.parse_watch(self.body(option("MNL", 150, 250), option("CEB", 120, 290)), watch, TODAY)
+        self.assertEqual((row["airport"], row["price"]), ("CEB", 120))
+        self.assertEqual((row["nyc_price"], row["ewr_price"], row["ewr_saving"]), (None, None, None))
+
     def test_detours_and_bare_fares_dont_win(self):
         row = run.parse_watch(self.body(option("JFK", 90, 600), option("LGA", 200, 150)), self.WATCH, TODAY)
         self.assertEqual(row["price"], 200)

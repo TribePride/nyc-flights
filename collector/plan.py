@@ -15,7 +15,7 @@ ANY_MONTH = 0             # cheapest dates in the next 6 months
 
 DAILY_BUDGET = 8          # 8 x 31 = 248, just under the free tier's 250 a month
 WATCHLIST = Path(__file__).resolve().parent.parent / "watchlist.json"
-ALL_NYC = "JFK,LGA,EWR"   # a watch checks all three in one call; EWR still has to clearly win to be shown
+ALL_NYC = "JFK,LGA,EWR"   # a watch checks all three in one call, unless it sets its own departure_id; EWR still has to clearly win to be shown
 VERIFY_EWR_MAX = 1        # EWR never takes more than one verification slot
 RESERVE = 2               # never spend the last few searches
 
