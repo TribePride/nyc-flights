@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T16:10:03+00:00",
+ "updated_at": "2026-12-17T18:16:27+00:00",
  "routes_tracked": 545,
  "watches": [
   {
@@ -665,6 +665,58 @@
    "lowest_seen_on": "2026-12-06",
    "days_tracked": 42,
    "days_out": 99
+  },
+  {
+   "id": "ph-japan-apr-2",
+   "name": "Philippines to Japan",
+   "departure_id": "MNL,CRK,CEB",
+   "arrival_id": "NRT,HND,KIX,NGO,FUK",
+   "start": "2027-04-02",
+   "every": 4,
+   "offset": 0,
+   "pending": true
+  },
+  {
+   "id": "ph-japan-apr-4",
+   "name": "Philippines to Japan",
+   "departure_id": "MNL,CRK,CEB",
+   "arrival_id": "NRT,HND,KIX,NGO,FUK",
+   "start": "2027-04-04",
+   "every": 4,
+   "offset": 1,
+   "pending": true
+  },
+  {
+   "id": "ph-japan-apr-7",
+   "name": "Philippines to Japan",
+   "departure_id": "MNL,CRK,CEB",
+   "arrival_id": "NRT,HND,KIX,NGO,FUK",
+   "start": "2027-04-07",
+   "every": 4,
+   "offset": 2,
+   "pending": true
+  },
+  {
+   "id": "ph-japan-apr-9",
+   "name": "Philippines to Japan",
+   "departure_id": "MNL,CRK,CEB",
+   "arrival_id": "NRT,HND,KIX,NGO,FUK",
+   "start": "2027-04-09",
+   "every": 4,
+   "offset": 3,
+   "pending": true
+  }
+ ],
+ "fare_watches": [
+  {
+   "id": "delta-deals",
+   "name": "Delta over $350",
+   "airline": "DL",
+   "min_price": 350,
+   "every": 2,
+   "offset": 1,
+   "last_checked": null,
+   "deals": []
   }
  ],
  "deals": [
