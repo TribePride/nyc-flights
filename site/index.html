@@ -48,7 +48,7 @@
   .spark polyline { fill: none; stroke: var(--muted); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; opacity: .55; }
   .spark circle { stroke: var(--card); stroke-width: 2; }
   .spark .down { fill: var(--great); } .spark .up { fill: var(--warn); } .spark .flat { fill: var(--muted); }
-  #watches { margin-bottom: 28px; } #watches h2 { margin-top: 0; }
+  #watches, #fares section { margin-bottom: 28px; } #watches h2, #fares h2 { margin-top: 0; }
   .deal:not(.mention):not(.pending) .price, .under { color: var(--c); }
   .under { font-weight: 650; }
   .nonstop { color: var(--great); font-weight: 600; }
@@ -85,6 +85,7 @@
     <p>Fixed dates, checked every morning. Color shows where today's fare sits for those exact dates.</p>
     <div class="grid" id="wgrid"></div>
   </section>
+  <div id="fares"></div>
   <div class="filters" id="filters"></div>
   <div class="legend">
     <span style="--k:var(--rare)">Rare · 35%+ under typical</span><span style="--k:var(--great)">Great · 20%+</span>
@@ -182,6 +183,12 @@ function watchCard(w) {
     ${bar(w)}</a>`;
 }
 
+function fareSection(w) {
+  const body = w.deals.length ? w.deals.map(card).join("")
+    : `<div class="empty" style="grid-column:1/-1">${w.last_checked ? `No deals right now. Last searched ${shortDate(w.last_checked)}.` : "Not searched yet."}</div>`;
+  return `<section><h2>${esc(w.name)}</h2><p>Round trips from JFK and LGA over $${w.min_price} that still count as a deal for the route.</p><div class="grid">${body}</div></section>`;
+}
+
 function render() {
   document.getElementById("filters").innerHTML = FILTERS.map(([id, label]) =>
     `<button data-f="${id}" aria-pressed="${id === active}">${label}</button>`).join("");
@@ -205,6 +212,7 @@ fetch(new URLSearchParams(location.search).has("sample") ? "deals.sample.json" :
     const watches = data.watches || [];
     document.getElementById("watches").hidden = !watches.length;
     document.getElementById("wgrid").innerHTML = watches.map(watchCard).join("");
+    document.getElementById("fares").innerHTML = (data.fare_watches || []).map(fareSection).join("");
     document.getElementById("sub").textContent += ` Updated ${ago(data.updated_at)} · ${data.routes_tracked} routes tracked.`;
     render();
   })

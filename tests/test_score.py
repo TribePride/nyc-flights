@@ -283,5 +283,63 @@ class Watches(unittest.TestCase):
             self.assertEqual(plan.prune_watchlist(TODAY), [])
 
 
+class FareWatches(unittest.TestCase):
+    WATCH = {"id": "delta-deals", "name": "Delta over $350", "airline": "DL", "min_price": 350, "every": 2, "offset": 1}
+    TRIP = {"id": "gone", "arrival_id": "ORD", "start": "2026-09-10", "end": "2026-09-12"}
+
+    def setUp(self):
+        import tempfile
+        with tempfile.NamedTemporaryFile("w", suffix=".json", delete=False) as fh:
+            json.dump([self.TRIP, self.WATCH], fh)
+        patch = mock.patch.object(plan, "WATCHLIST", Path(fh.name))
+        patch.start()
+        self.addCleanup(patch.stop)
+
+    def tag(self, row):
+        return {**row, "id": "delta-deals"}
+
+    def test_never_treated_as_a_trip_or_pruned(self):
+        self.assertEqual(plan.active_watches(TODAY), [])
+        self.assertEqual(plan.prune_watchlist(TODAY), ["gone"])
+        self.assertEqual(plan.fare_watches(), [self.WATCH])
+
+    def test_runs_every_other_day_and_tours_every_region(self):
+        due = [TODAY + timedelta(days=d) for d in range(12) if plan.due_fare_watches(TODAY + timedelta(days=d))]
+        self.assertEqual(len(due), 6)
+        seen = {(q["travel_duration"], q["area"]) for q in (plan.fare_watch_query(self.WATCH, d) for d in due)}
+        self.assertEqual(seen, {(1, None), (2, None)} | {(2, r) for r in plan.REGIONS})
+
+    def test_shows_only_deals_over_the_minimum(self):
+        verified = [self.tag(v) for v in (
+            ver("NYC", "LIH", 469, [608, 809]),                     # great
+            ver("NYC", "EYW", 399, [411, 651]),                     # good
+            ver("NYC", "JAC", 539, [467, 789], level="typical"),    # not a deal
+            ver("NYC", "ATL", 350, [500, 700]),                     # a deal, but not over $350
+        )]
+        board = run.build_fare_watches([], verified, TODAY)[0]
+        self.assertEqual([(d["dest"], d["tier"]) for d in board["deals"]], [("LIH", "great"), ("EYW", "good")])
+        self.assertIsNone(board["last_checked"])
+
+    def test_check_searches_one_airline_and_verifies_one_fare_over_the_minimum(self):
+        found = [obs("NYC", "ATL", 120), obs("NYC", "LIH", 469, miles=4900)]
+        with mock.patch.object(run.serp, "explore", return_value={}) as explore, \
+             mock.patch.object(run.serp, "flights", return_value={}) as flights, \
+             mock.patch.object(run, "parse_explore", return_value=found), \
+             mock.patch.object(run, "parse_flights", return_value=ver("NYC", "LIH", 469, [608, 809])), \
+             mock.patch("builtins.print"):
+            rows, confirmed = run.check_fare_watch(self.WATCH, [], [], TODAY)
+        self.assertEqual((explore.call_args.args[0], explore.call_args.kwargs["airline"]), ("JFK,LGA", "DL"))
+        self.assertEqual((flights.call_count, flights.call_args.args[:2], flights.call_args.kwargs["airline"]),
+                         (1, ("JFK,LGA", "LIH"), "DL"))
+        self.assertEqual({r["id"] for r in rows + confirmed}, {"delta-deals"})
+
+    def test_airline_filter_reaches_serpapi(self):
+        with mock.patch.object(run.serp, "_get", return_value={}) as get:
+            run.serp.explore("JFK,LGA", 2, 0, airline="DL")
+            run.serp.flights("JFK,LGA", "LIH", "2027-02-17", "2027-02-24", airline="DL")
+            run.serp.explore("JFK,LGA", 2, 0)
+        self.assertEqual([c.args[1].get("include_airlines") for c in get.call_args_list], ["DL", "DL", None])
+
+
 if __name__ == "__main__":
     unittest.main()

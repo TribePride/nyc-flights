@@ -24,6 +24,14 @@ Newark fares must be Great or better and beat the best JFK/LGA fare to the same 
 {"id": "ph-japan-apr-2", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-02"}
 ```
 
+### Fare watches
+
+An entry with no dates watches an airline instead of a trip: any destination from JFK or LGA on that airline, over `min_price`, shown in its own section when it clears the same Good/Great/Rare bar as everything else. Each check costs two searches (one airline-only explore call, then one verification of the best candidate) and comes out of the verification slots. It is skipped on days without room for both. Checks take turns through North American weekends, North American weeks, then each far region. Prices go in `data/fare_watches/`, apart from the main history, because one airline's fares run higher than a route's cheapest. To check one right now, use `--watches-only --only <id>`.
+
+```json
+{"id": "delta-deals", "name": "Delta over $350", "airline": "DL", "min_price": 350, "every": 2, "offset": 1}
+```
+
 ## Price movement
 
 Every card shows whether the price went up or down since the previous check (green ▼ is cheaper, orange ▲ is dearer), the overall move since tracking began, and a sparkline of up to 30 daily points. For watched trips this is the fare for those exact dates. For deal and honorable-mention cards it is the route's cheapest listing for that trip length, whose dates can shift from day to day.

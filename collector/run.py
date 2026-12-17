@@ -18,6 +18,9 @@ ROOT = Path(__file__).resolve().parent.parent
 OBS_DIR = ROOT / "data" / "observations"
 VER_DIR = ROOT / "data" / "verified"
 WATCH_DIR = ROOT / "data" / "watches"
+# One-airline prices run higher than a route's cheapest fare, so they get their own history.
+FARE_OBS_DIR = ROOT / "data" / "fare_watches" / "observations"
+FARE_VER_DIR = ROOT / "data" / "fare_watches" / "verified"
 DEALS = ROOT / "site" / "deals.json"
 
 HISTORY_DAYS = 90
@@ -118,8 +121,8 @@ def best_nyc_price(observations, dest, since):
     return min(prices) if prices else None
 
 
-def pick_candidates(todays, observations, verified, slots, today):
-    """Rank today's observations and choose which to spend verification calls on."""
+def pick_candidates(todays, observations, verified, slots, today, min_price=0):
+    """Rank today's observations and choose which to spend verification calls on. Fares must be over min_price."""
     history = route_history(observations)
     curve = score.fit_distance_curve(todays)
 
@@ -131,6 +134,8 @@ def pick_candidates(todays, observations, verified, slots, today):
     ranked = []
     for o in todays:
         key = (o["origin"], o["dest"])
+        if o["price"] <= min_price:
+            continue
         if key in recent and o["price"] > 0.9 * recent[key]:
             continue  # checked recently and it hasn't dropped another 10%
         if o["origin"] == "EWR":
@@ -352,13 +357,50 @@ def build_mentions(observations, verified, today):
     return near[:MENTION_LIMIT]
 
 
-def write_deals(observations, verified, today, watch_rows=()):
+def check_fare_watch(watch, observations, verified, today):
+    """Spend two searches on a fare watch: list the airline's fares, then verify the most promising one.
+
+    Returns (new observations, new verified rows), both tagged with the watch id.
+    """
+    q = plan.fare_watch_query(watch, today)
+    body = serp.explore(q["departure_id"], q["travel_duration"], q["month"], q["arrival_area_id"], airline=watch["airline"])
+    found = [{**r, "id": watch["id"]} for r in parse_explore(body, q, today)]
+    print(f"fare watch {watch['id']} -> {q['area'] or 'North America'} dur={q['travel_duration']}: {len(found)} destinations, "
+          f"{sum(r['price'] > watch['min_price'] for r in found)} over ${watch['min_price']}")
+    past = [r for r in observations if r["id"] == watch["id"]]
+    checked = [r for r in verified if r["id"] == watch["id"]]
+    new = []
+    for o in pick_candidates(found, past + found, checked, 1, today, watch["min_price"]):
+        try:
+            v = parse_flights(serp.flights(q["departure_id"], o["dest"], o["start"], o["end"], airline=watch["airline"]), o, today)
+        except serp.SerpError as e:
+            print(f"fare watch {watch['id']} verify failed {o['dest']}: {e}", file=sys.stderr)
+            continue
+        if v:
+            print(f"fare watch {watch['id']}: {v['airport']}-{v['dest']} ${v['price']} level={v['insights']['price_level']} "
+                  f"typical={v['insights']['typical_price_range']}")
+            new.append({**v, "id": watch["id"]})
+    return found, new
+
+
+def build_fare_watches(observations, verified, today):
+    """Each fare watch with the verified fares that are over its minimum and clear the usual deal bar."""
+    out = []
+    for w in plan.fare_watches():
+        obs = [r for r in observations if r["id"] == w["id"]]
+        ver = [r for r in verified if r["id"] == w["id"] and r["price"] > w["min_price"]]
+        out.append({**w, "last_checked": max((r["date"] for r in obs), default=None), "deals": build_deals(obs, ver, today)})
+    return out
+
+
+def write_deals(observations, verified, today, watch_rows=(), fare_obs=(), fare_ver=()):
     DEALS.parent.mkdir(parents=True, exist_ok=True)
     deals = build_deals(observations, verified, today)
     DEALS.write_text(json.dumps({
         "updated_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "routes_tracked": len({(o["origin"], o["dest"]) for o in observations}),
         "watches": build_watches(list(watch_rows), today),
+        "fare_watches": build_fare_watches(fare_obs, fare_ver, today),
         "deals": deals,
         "honorable_mentions": [] if deals else build_mentions(observations, verified, today),
     }, indent=1))
@@ -369,21 +411,31 @@ def main(argv):
     today = date.today()
     since = today - timedelta(days=HISTORY_DAYS)
     observations, verified, watch_rows = _read(OBS_DIR, since), _read(VER_DIR, since), _read(WATCH_DIR, since)
+    fare_obs, fare_ver = _read(FARE_OBS_DIR, since), _read(FARE_VER_DIR, since)
 
     if "--build" in argv:
-        print(f"{len(write_deals(observations, verified, today, watch_rows))} deals written")
+        print(f"{len(write_deals(observations, verified, today, watch_rows, fare_obs, fare_ver))} deals written")
         return 0
 
     watches, queries = plan.due_watches(today), plan.discovery_queries(today)
+    fare_watches = plan.due_fare_watches(today)
     if "--only" in argv:  # e.g. --watches-only --only manila-mar, to check a newly added trip right away
-        watches = [w for w in plan.active_watches(today) if w["id"] == argv[argv.index("--only") + 1]]
+        only = argv[argv.index("--only") + 1]
+        watches = [w for w in plan.active_watches(today) if w["id"] == only]
+        fare_watches = [w for w in plan.fare_watches() if w["id"] == only]
+    elif "--watches-only" in argv:
+        fare_watches = []   # these cost two searches, so by hand they only run when named
     if "--dry-run" in argv:
         watches, queries, slots = plan.fit_budget(watches, queries, 250)
         for w in watches:
             print("watch  ", w)
         for q in queries:
             print("explore", q)
-        print(f"+ up to {slots} verifications = {len(watches) + len(queries) + slots} calls max")
+        fare_watches = fare_watches[:slots // plan.FARE_WATCH_COST]
+        for w in fare_watches:
+            print("fares  ", w, plan.fare_watch_query(w, today))
+        slots -= plan.FARE_WATCH_COST * len(fare_watches)
+        print(f"+ up to {slots} verifications = {len(watches) + len(queries) + plan.FARE_WATCH_COST * len(fare_watches) + slots} calls max")
         return 0
 
     left = serp.searches_left()
@@ -392,9 +444,11 @@ def main(argv):
     if "--watches-only" in argv:
         queries = []
     watches, queries, slots = plan.fit_budget(watches, queries, left)
+    fare_watches = fare_watches[:slots // plan.FARE_WATCH_COST]   # skipped on days without room for both searches
+    slots -= plan.FARE_WATCH_COST * len(fare_watches)
     if "--watches-only" in argv:
         slots = 0
-    print(f"{left} searches left; running {len(watches)} watches, {len(queries)} discovery, up to {slots} verification")
+    print(f"{left} searches left; running {len(watches)} watches, {len(queries)} discovery, {len(fare_watches)} fare watches, up to {slots} verification")
 
     checked = []
     for w in watches:
@@ -422,6 +476,17 @@ def main(argv):
     _append(OBS_DIR, todays, today)
     observations += todays
 
+    for w in fare_watches:
+        try:
+            found, confirmed = check_fare_watch(w, fare_obs, fare_ver, today)
+        except serp.SerpError as e:
+            print(f"fare watch failed {w['id']}: {e}", file=sys.stderr)
+            continue
+        _append(FARE_OBS_DIR, found, today)
+        _append(FARE_VER_DIR, confirmed, today)
+        fare_obs += found
+        fare_ver += confirmed
+
     new = []
     for o in pick_candidates(todays, observations, verified, slots, today):
         try:
@@ -436,7 +501,7 @@ def main(argv):
     _append(VER_DIR, new, today)
     verified += new
 
-    print(f"{len(write_deals(observations, verified, today, watch_rows))} deals on the site")
+    print(f"{len(write_deals(observations, verified, today, watch_rows, fare_obs, fare_ver))} deals on the site")
     return 0 if todays or checked or not queries else 1
 
 

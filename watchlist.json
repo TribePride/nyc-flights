@@ -10,5 +10,6 @@
   {"id": "ph-japan-apr-2", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-02", "every": 4, "offset": 0},
   {"id": "ph-japan-apr-4", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-04", "every": 4, "offset": 1},
   {"id": "ph-japan-apr-7", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-07", "every": 4, "offset": 2},
-  {"id": "ph-japan-apr-9", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-09", "every": 4, "offset": 3}
+  {"id": "ph-japan-apr-9", "name": "Philippines to Japan", "departure_id": "MNL,CRK,CEB", "arrival_id": "NRT,HND,KIX,NGO,FUK", "start": "2027-04-09", "every": 4, "offset": 3},
+  {"id": "delta-deals", "name": "Delta over $350", "airline": "DL", "min_price": 350, "every": 2, "offset": 1}
 ]

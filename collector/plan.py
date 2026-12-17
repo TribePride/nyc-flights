@@ -18,11 +18,17 @@ WATCHLIST = Path(__file__).resolve().parent.parent / "watchlist.json"
 ALL_NYC = "JFK,LGA,EWR"   # a watch checks all three in one call, unless it sets its own departure_id; EWR still has to clearly win to be shown
 VERIFY_EWR_MAX = 1        # EWR never takes more than one verification slot
 RESERVE = 2               # never spend the last few searches
+FARE_WATCH_COST = 2       # one airline-only explore call plus one verification
 
 
 def _query(origin, duration, area=None):
     return {"origin": origin, "departure_id": ORIGINS[origin], "travel_duration": duration,
             "month": ANY_MONTH, "area": area, "arrival_area_id": REGIONS.get(area)}
+
+
+def _wide_cycle():
+    """Weekend and week-long North America, then each far region: a full tour, one query at a time."""
+    return [(WEEKEND, None), (WEEK, None)] + [(WEEK, r) for r in REGIONS]
 
 
 def discovery_queries(today=None):
@@ -34,7 +40,7 @@ def discovery_queries(today=None):
     today = today or date.today()
     day = today.toordinal()
     regions = list(REGIONS)
-    ewr_cycle = [(WEEKEND, None), (WEEK, None)] + [(WEEK, r) for r in regions]
+    ewr_cycle = _wide_cycle()
     return [
         _query("NYC", (WEEKEND, WEEK)[day % 2]),
         _query("NYC", WEEK, regions[day % len(regions)]),
@@ -43,7 +49,11 @@ def discovery_queries(today=None):
 
 
 def _departed(watch, today):
-    return watch["start"] <= today.isoformat()
+    return "start" in watch and watch["start"] <= today.isoformat()   # fare watches have no dates and never depart
+
+
+def _due(watch, today):
+    return (today.toordinal() + watch.get("offset", 0)) % watch.get("every", 1) == 0
 
 
 def active_watches(today=None):
@@ -51,7 +61,7 @@ def active_watches(today=None):
     today = today or date.today()
     if not WATCHLIST.exists():
         return []
-    watches = [w for w in json.loads(WATCHLIST.read_text()) if not _departed(w, today)]
+    watches = [w for w in json.loads(WATCHLIST.read_text()) if "start" in w and not _departed(w, today)]
     return sorted(watches, key=lambda w: (w["start"], w.get("end", "")))  # soonest departure first, whatever the file order
 
 
@@ -75,7 +85,27 @@ def due_watches(today=None):
     those are, so two every-other-day watches with offsets 0 and 1 take turns instead of landing on the same day.
     """
     today = today or date.today()
-    return [w for w in active_watches(today) if (today.toordinal() + w.get("offset", 0)) % w.get("every", 1) == 0]
+    return [w for w in active_watches(today) if _due(w, today)]
+
+
+def fare_watches():
+    """Watchlist entries with no dates: any destination from JFK/LGA on one airline, over a minimum price."""
+    if not WATCHLIST.exists():
+        return []
+    return [w for w in json.loads(WATCHLIST.read_text()) if "start" not in w]
+
+
+def due_fare_watches(today=None):
+    today = today or date.today()
+    return [w for w in fare_watches() if _due(w, today)]
+
+
+def fare_watch_query(watch, today=None):
+    """The airline-only explore call for this check. Each check moves on to the next trip length or region."""
+    today = today or date.today()
+    cycle = _wide_cycle()
+    turn = (today.toordinal() + watch.get("offset", 0)) // watch.get("every", 1)
+    return _query("NYC", *cycle[turn % len(cycle)])
 
 
 def fit_budget(watches, queries, searches_left):
