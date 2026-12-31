@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-30T17:22:37+00:00",
+ "updated_at": "2026-12-31T17:35:47+00:00",
  "routes_tracked": 541,
  "watches": [
   {
@@ -15,7 +15,7 @@
    "airline": "Frontier",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI3LTAyLTA1KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNBVEwaMhIKMjAyNy0wMi0wNygBagcIARIDQVRMcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-30T17:22:09+00:00",
+   "checked_at": "2026-12-31T17:35:21+00:00",
    "is_ewr": false,
    "alt": {
     "price": 107,
@@ -91,16 +91,20 @@
     [
      "2026-12-30",
      126
+    ],
+    [
+     "2026-12-31",
+     126
     ]
    ],
    "change": 0,
-   "change_since": "2026-12-29",
+   "change_since": "2026-12-30",
    "change_total": -14,
    "first_date": "2026-12-16",
    "lowest_seen": 126,
    "lowest_seen_on": "2026-12-18",
-   "days_tracked": 15,
-   "days_out": 37
+   "days_tracked": 16,
+   "days_out": 36
   },
   {
    "id": "jacksonville-mar",
@@ -115,13 +119,13 @@
    "airline": "American",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhoyEgoyMDI3LTAzLTA2KAFqBwgBEgNKRktqBwgBEgNMR0FqBwgBEgNFV1JyBwgBEgNKQVgaMhIKMjAyNy0wMy0wOCgBagcIARIDSkFYcgcIARIDSkZLcgcIARIDTEdBcgcIARIDRVdSQAFIAXABmAEB&tfu=EgIIAQ",
-   "checked_at": "2026-12-30T17:22:13+00:00",
+   "checked_at": "2026-12-31T17:35:25+00:00",
    "is_ewr": false,
    "alt": {
-    "price": 303,
-    "airport": "LGA",
+    "price": 283,
+    "airport": "EWR",
     "stops": 1,
-    "minutes": 589
+    "minutes": 626
    },
    "bare_fare": false,
    "level": "typical",
@@ -191,16 +195,20 @@
     [
      "2026-12-30",
      371
+    ],
+    [
+     "2026-12-31",
+     371
     ]
    ],
-   "change": 57,
-   "change_since": "2026-12-29",
+   "change": 0,
+   "change_since": "2026-12-30",
    "change_total": 68,
    "first_date": "2026-12-16",
    "lowest_seen": 264,
    "lowest_seen_on": "2026-12-19",
-   "days_tracked": 15,
-   "days_out": 66
+   "days_tracked": 16,
+   "days_out": 65
   },
   {
    "id": "manila-mar",
@@ -355,8 +363,8 @@
    "first_date": "2026-10-27",
    "lowest_seen": 823,
    "lowest_seen_on": "2026-12-06",
-   "days_tracked": 42,
-   "days_out": 86
+   "days_tracked": 41,
+   "days_out": 85
   },
   {
    "id": "ph-japan-apr-2",
@@ -406,7 +414,7 @@
    "lowest_seen": 130,
    "lowest_seen_on": "2026-12-18",
    "days_tracked": 4,
-   "days_out": 93
+   "days_out": 92
   },
   {
    "id": "ph-japan-apr-4",
@@ -457,7 +465,7 @@
    "lowest_seen": 130,
    "lowest_seen_on": "2026-12-21",
    "days_tracked": 3,
-   "days_out": 95
+   "days_out": 94
   },
   {
    "id": "ph-japan-apr-7",
@@ -503,7 +511,7 @@
    "lowest_seen": 127,
    "lowest_seen_on": "2026-12-24",
    "days_tracked": 3,
-   "days_out": 98
+   "days_out": 97
   },
   {
    "id": "ph-japan-apr-9",
@@ -513,14 +521,14 @@
    "start": "2027-04-09",
    "every": 4,
    "offset": 3,
-   "price": 132,
+   "price": 128,
    "airport": "CEB",
    "arrives": "KIX",
    "ewr_saving": null,
    "airline": "Cebu Pacific",
    "stops": 0,
    "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhpWEgoyMDI3LTA0LTA5KAFqBwgBEgNNTkxqBwgBEgNDUktqBwgBEgNDRUJyBwgBEgNOUlRyBwgBEgNITkRyBwgBEgNLSVhyBwgBEgNOR09yBwgBEgNGVUtAAUgBcAGYAQI&tfu=EgIIAQ",
-   "checked_at": "2026-12-27T16:42:43+00:00",
+   "checked_at": "2026-12-31T17:35:26+00:00",
    "is_ewr": false,
    "alt": null,
    "bare_fare": false,
@@ -540,16 +548,20 @@
     [
      "2026-12-27",
      132
+    ],
+    [
+     "2026-12-31",
+     128
     ]
    ],
-   "change": 19,
-   "change_since": "2026-12-23",
-   "change_total": 19,
+   "change": -4,
+   "change_since": "2026-12-27",
+   "change_total": 15,
    "first_date": "2026-12-19",
    "lowest_seen": 113,
    "lowest_seen_on": "2026-12-19",
-   "days_tracked": 3,
-   "days_out": 100
+   "days_tracked": 4,
+   "days_out": 99
   }
  ],
  "fare_watches": [
@@ -560,44 +572,44 @@
    "min_price": 350,
    "every": 2,
    "offset": 1,
-   "last_checked": "2026-12-29",
+   "last_checked": "2026-12-31",
    "deals": [
     {
      "tier": "good",
      "origin": "JFK",
      "is_ewr": false,
      "ewr_saving": null,
-     "dest": "DXB",
-     "name": "Dubai",
-     "country": "United Arab Emirates",
-     "domestic": false,
-     "price": 709,
+     "dest": "SEA",
+     "name": "Seattle",
+     "country": "United States",
+     "domestic": true,
+     "price": 357,
      "typical": [
-      790,
-      1200
+      395,
+      670
      ],
      "under_pct": 10,
-     "position": -0.2,
+     "position": -0.14,
      "z": null,
-     "start": "2027-05-06",
-     "end": "2027-05-12",
+     "start": "2027-01-23",
+     "end": "2027-01-30",
      "trip": "week",
-     "airline": "KLM",
-     "stops": 1,
+     "airline": "Delta",
+     "stops": 0,
      "bare_fare": false,
-     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhotEgoyMDI3LTA1LTA2KAEyAkRMagcIARIDSkZLagcIARIDTEdBcgcIARIDRFhCGi0SCjIwMjctMDUtMTIoATICRExqBwgBEgNEWEJyBwgBEgNKRktyBwgBEgNMR0FAAUgBcAGYAQE&tfu=EgIIAQ",
-     "thumbnail": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8I-qzYsk8MfqbtG7XZriHCE-pfBAmDIEitgTNi6pkd4ydYfON7ave6PO0r4SphWZcLjoAZuDchjD45415sUjceoYWW2iZuva8SQ9Spg",
-     "verified_at": "2026-12-27T16:43:31+00:00",
+     "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhotEgoyMDI3LTAxLTIzKAEyAkRMagcIARIDSkZLagcIARIDTEdBcgcIARIDU0VBGi0SCjIwMjctMDEtMzAoATICRExqBwgBEgNTRUFyBwgBEgNKRktyBwgBEgNMR0FAAUgBcAGYAQE&tfu=EgIIAQ",
+     "thumbnail": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSSAiBpSv2yUgizRXFmwGP3MTh6M7DGi6u5WgjN5zbRJ9jD42_UzeQNdCTyuPiU5fj8jF1Podav6__a_A",
+     "verified_at": "2026-12-31T17:35:42+00:00",
      "history": [
       [
-       "2026-12-27",
-       709
+       "2026-12-31",
+       357
       ]
      ],
      "change": null,
      "change_since": null,
      "change_total": null,
-     "first_date": "2026-12-27"
+     "first_date": "2026-12-31"
     }
    ]
   }
@@ -784,10 +796,6 @@
    "verified_at": "2026-12-28T20:26:38+00:00",
    "history": [
     [
-     "2026-10-01",
-     1044
-    ],
-    [
      "2026-10-05",
      1044
     ],
@@ -859,7 +867,7 @@
    "change": 0,
    "change_since": "2026-12-24",
    "change_total": -148,
-   "first_date": "2026-10-01"
+   "first_date": "2026-10-05"
   },
   {
    "tier": "rare",
@@ -872,30 +880,22 @@
    "domestic": true,
    "price": 66,
    "typical": [
-    55,
+    60,
     235
    ],
-   "under_pct": -129,
-   "position": 0.39,
+   "under_pct": -110,
+   "position": 0.38,
    "z": -3.2,
-   "start": "2027-02-04",
-   "end": "2027-02-10",
+   "start": "2027-02-20",
+   "end": "2027-02-26",
    "trip": "week",
    "airline": "Frontier",
    "stops": 0,
    "bare_fare": true,
-   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTA0KAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNNQ08aKRIKMjAyNy0wMi0xMCgBagcIARIDTUNPcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
+   "url": "https://www.google.com/travel/flights?hl=en&gl=us&curr=USD&tfs=CBwQAhopEgoyMDI3LTAyLTIwKAFqBwgBEgNKRktqBwgBEgNMR0FyBwgBEgNNQ08aKRIKMjAyNy0wMi0yNigBagcIARIDTUNPcgcIARIDSkZLcgcIARIDTEdBQAFIAXABmAEB&tfu=EgIIAQ",
    "thumbnail": "https://encrypted-tbn2.gstatic.com/licensed-image?q=tbn:ANd9GcS3xnYk_lGP7Z8SnXNwAITWUnFAzk9EgdltcnifbUZ4YmM98UmHYrvAcE2BdOo4UqiROPXA25uWGlUJbglqLWoptWA76kEGZm09ppMA8A",
-   "verified_at": "2026-12-27T16:43:34+00:00",
+   "verified_at": "2026-12-31T17:35:47+00:00",
    "history": [
-    [
-     "2026-10-08",
-     130
-    ],
-    [
-     "2026-10-10",
-     130
-    ],
     [
      "2026-10-12",
      126
@@ -1007,12 +1007,20 @@
     [
      "2026-12-27",
      66
+    ],
+    [
+     "2026-12-29",
+     72
+    ],
+    [
+     "2026-12-31",
+     66
     ]
    ],
-   "change": 0,
-   "change_since": "2026-12-25",
-   "change_total": -64,
-   "first_date": "2026-10-08"
+   "change": -6,
+   "change_since": "2026-12-29",
+   "change_total": -60,
+   "first_date": "2026-10-12"
   },
   {
    "tier": "great",
